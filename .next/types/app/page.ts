@@ -1,4 +1,4 @@
-// File: C:\Users\Realme\Desktop\dimentia\app\page.tsx
+// File: C:\dimentia\app\page.tsx
 import * as entry from '../../../app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

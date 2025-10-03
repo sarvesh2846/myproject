@@ -1,4 +1,4 @@
-// File: C:\Users\Realme\Desktop\dimentia\app\tests\cognitive\page.tsx
+// File: C:\dimentia\app\tests\cognitive\page.tsx
 import * as entry from '../../../../../app/tests/cognitive/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

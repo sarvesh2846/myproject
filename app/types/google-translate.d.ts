@@ -1,13 +1,15 @@
 declare global {
+  interface GoogleTranslateElementConstructor {
+    new (options: any, elementId: string): void
+    InlineLayout: {
+      SIMPLE: number
+    }
+  }
+
   interface Window {
     google: {
       translate: {
-        TranslateElement: new (options: any, elementId: string) => void
-        TranslateElement: {
-          InlineLayout: {
-            SIMPLE: number
-          }
-        }
+        TranslateElement: GoogleTranslateElementConstructor
       }
     }
     googleTranslateElementInit: () => void

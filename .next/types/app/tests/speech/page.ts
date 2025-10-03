@@ -1,4 +1,4 @@
-// File: C:\Users\Realme\Desktop\dimentia\app\tests\speech\page.tsx
+// File: C:\dimentia\app\tests\speech\page.tsx
 import * as entry from '../../../../../app/tests/speech/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

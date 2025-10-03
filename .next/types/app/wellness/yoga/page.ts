@@ -1,4 +1,4 @@
-// File: C:\Users\Realme\Desktop\dimentia\app\wellness\yoga\page.tsx
+// File: C:\dimentia\app\wellness\yoga\page.tsx
 import * as entry from '../../../../../app/wellness/yoga/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

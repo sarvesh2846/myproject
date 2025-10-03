@@ -1,9 +1,21 @@
 {
-  "/page": "app/page.js",
+  "/_not-found": "app/_not-found.js",
+  "/about/page": "app/about/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/dashboard/faculty/page": "app/dashboard/faculty/page.js",
+  "/dashboard/doctor/page": "app/dashboard/doctor/page.js",
+  "/dashboard/guardian/page": "app/dashboard/guardian/page.js",
+  "/dashboard/patient/page": "app/dashboard/patient/page.js",
   "/how-it-works/page": "app/how-it-works/page.js",
   "/login/page": "app/login/page.js",
-  "/wellness/page": "app/wellness/page.js",
-  "/dashboard/patient/page": "app/dashboard/patient/page.js",
+  "/page": "app/page.js",
   "/register/page": "app/register/page.js",
-  "/about/page": "app/about/page.js"
+  "/resources/page": "app/resources/page.js",
+  "/test-language/page": "app/test-language/page.js",
+  "/tests/cognitive/page": "app/tests/cognitive/page.js",
+  "/tests/results/page": "app/tests/results/page.js",
+  "/tests/picture/page": "app/tests/picture/page.js",
+  "/tests/speech/page": "app/tests/speech/page.js",
+  "/wellness/yoga/page": "app/wellness/yoga/page.js",
+  "/wellness/page": "app/wellness/page.js"
 }
